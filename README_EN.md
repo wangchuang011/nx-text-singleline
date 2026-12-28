@@ -4,6 +4,10 @@
 
 Turn selected **double-line text outlines** (outer loops + inner holes) in Siemens UG/NX into **single-line centerlines** ready for single-pass engraving. Benchmarked against WENTAI's *Convert to Single Line* ("变为单线"). Verified on **Siemens Designcenter NX 2512 (DC 2512)**; current version **v3.23c**.
 
+
+![Chinese character centerline extraction](docs/hanzi_batch.png)
+![Open stroke recovery before / after](docs/open_stroke_recovery.png)
+
 This is an open community project. The main algorithm works, but **several concrete bugs and edge cases remain for Chinese characters** (see [Known Issues](#known-issues)). Issues, pull requests, WENTAI reference samples and criterion improvements are all welcome.
 
 ---
