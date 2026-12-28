@@ -184,6 +184,8 @@ A retired function `removeHubShortLinks` (early attempt to delete "short links i
 
 **Alignment with the WENTAI reference**: built-in 62-character reference (A–Z/a–z/0–9), 142 output chains; for the vast majority of characters, one-way Hausdorff distance is `< 0.02` glyph height. The `J` flagged by the diagnostic tool is a false positive caused by its coarse x-column splitting (noted in the diagnostics README).
 
+**Verified in NX Text feature**: tested on DC 2512 inside the native **Text** feature with SimHei (Heiti), 10 mm glyph height — uppercase/lowercase Latin letters and digits extract cleanly. This matches the 62-character reference baseline, confirming the full sampling → grouping → medial axis → chain pipeline works inside the real Text feature. Chinese characters, serif fonts and extreme glyph heights remain in the [Known Issues](#known-issues) scope.
+
 ---
 
 ## Verification and regression
